@@ -1,15 +1,14 @@
-<html lang="pt-BR"><head>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
   <meta charset="UTF-8">
-<!-- This site is hosted on Netlify. Anyone can build and deploy a site
-     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=d2b0d46c-4682-4dbf-a1d5-7be0bdfcd642
-     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Dev Barber: corte, barba e agendamento r&#225;pido pelo WhatsApp.">
-  <title>Ateli&#234; da costureira - Voc&#234; bem vestido!</title>
+  <meta name="description" content="Dev Barber: corte, barba e agendamento rápido pelo WhatsApp.">
+  <title>Ateliê da costureira - Você bem vestido!</title>
 
   <!-- Animações ao rolar a página (AOS) -->
   <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
-  
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 
   <!-- Ícones (Font Awesome) -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
@@ -18,35 +17,47 @@
        A fonte Sora é carregada por ele, a partir da pasta fontes/ -->
   <link rel="stylesheet" href="estilo.css">
 </head>
-<body data-aos-easing="ease" data-aos-duration="400" data-aos-delay="0">
+<body>
 
   <!-- CABEÇALHO -->
   <div class="fundo-inicio">
     <header>
 
       <nav class="cabecalho-conteudo conteiner">
-        <div class="cabecalho-icones aos-init aos-animate" data-aos="fade-down">
+        <div class="cabecalho-icones" data-aos="fade-down">
           <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram fa-2x"></i></a>
           <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook fa-2x"></i></a>
           <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok fa-2x"></i></a>
         </div>
 
-        <div data-aos-delay="300" class="cabecalho-logo aos-init aos-animate" data-aos="fade-up">
-          <img data-aos="flip-up" data-aos-delay="300" data-aos-duration="1500" src="imagem/logo-ma.webp" alt="Logo da barbearia" class="aos-init aos-animate">
+        <div class="cabecalho-logo" data-aos="fade-up" data-aos-delay="300">
+          <img
+            data-aos="flip-up"
+            data-aos-delay="300"
+            data-aos-duration="1500"
+            src="imagem/logo-ma.webp"
+            alt="Logo da barbearia"
+          >
         </div>
 
-        <div data-aos="fade-down" class="aos-init aos-animate">
-          <a class="cabecalho-botao" href="https://api.whatsapp.com/send?phone=5511000000000&amp;text=Quero%20fazer%20um%20agendamento%20hoje!" target="_blank" rel="noopener">
-            Agende um hor&#225;rio!
+        <div data-aos="fade-down">
+          <a class="cabecalho-botao"
+             href="https://api.whatsapp.com/send?phone=5511000000000&text=Quero%20fazer%20um%20agendamento%20hoje!"
+             target="_blank" rel="noopener">
+            Agende um horário!
           </a>
         </div>
       </nav>
 
-      <main class="destaque conteiner aos-init aos-animate" data-aos="fade-up" data-aos-delay="400">
-        <h1>SUA ROUPA &#201; UM REFLEXO DA SUA PERSONALIDADE.</h1>
-        <p>Hor&#225;rio de funcionamento: 12:00 &#224;s 22:00</p>
-        <a href="https://api.whatsapp.com/send?phone=5511000000000&amp;text=Quero%20fazer%20um%20agendamento%20hoje!" class="botao-contato" target="_blank" rel="noopener">
-         Agende um hor&#225;rio!
+      <main class="destaque conteiner" data-aos="fade-up" data-aos-delay="400">
+        <h1>SUA ROUPA É UM REFLEXO DA SUA PERSONALIDADE.</h1>
+        <p>Horário de funcionamento: 12:00 às 22:00</p>
+        <a
+          href="https://api.whatsapp.com/send?phone=5511000000000&text=Quero%20fazer%20um%20agendamento%20hoje!"
+          class="botao-contato"
+          target="_blank" rel="noopener"
+        >
+         Agende um horário!
         </a>
       </main>
 
@@ -56,14 +67,14 @@
   <!-- SOBRE -->
   <section class="sobre">
     <div class="conteiner sobre-conteudo">
-      <div data-aos="zoom-in" data-aos-delay="100" class="aos-init">
-        <img alt="Fotos de cortes de cabelo e barba feitos na barbearia" src="imagem/fundo_sobre.webp">
+      <div data-aos="zoom-in" data-aos-delay="100">
+        <img src="imagem/fundo_sobre.webp" alt="Fotos de cortes de cabelo e barba feitos na barbearia">
       </div>
 
-      <div class="sobre-descricao aos-init" data-aos="zoom-out-left" data-aos-delay="250">
+      <div class="sobre-descricao" data-aos="zoom-out-left" data-aos-delay="250">
         <h2>Sobre</h2>
-        <p>Aqui voc&#234; pode criar, remendar ou modificar suas roupas para se destacar com estilo e conforto.</p>
-        <p>Estamos abertos do <strong>12:00</strong> &#224;s <strong>22:00</strong></p>
+        <p>Aqui você pode criar, remendar ou modificar suas roupas para se destacar com estilo e conforto.</p>
+        <p>Estamos abertos do <strong>12:00</strong> às <strong>22:00</strong></p>
       </div>
     </div>
   </section>
@@ -72,33 +83,33 @@
   <section class="servicos">
 
     <div class="servicos-conteudo conteiner">
-      <h2>Servi&#231;os</h2>
-      <p>Escolha o servi&#231;o, agende pelo WhatsApp e chegue na hora marcada. Logo abaixo vo&#231;&#234; pode ver os tipos de servi&#231;os dispon&#237;veis.</p>
+      <h2>Serviços</h2>
+      <p>Escolha o serviço, agende pelo WhatsApp e chegue na hora marcada. Logo abaixo voçê pode ver os tipos de serviços disponíveis.</p>
     </div>
 
     <section class="costuras">
 
-      <div data-aos="fade-up" data-aos-delay="150" class="costura aos-init">
+      <div class="costura" data-aos="fade-up" data-aos-delay="150">
         <img src="imagem/sf1.webp" alt="Corte normal">
         <div class="servicos-info">
           <strong>Roupas do zero com tecido</strong>
-          <span class="ajustes-preco"><a href="https://api.whatsapp.com/send?phone=5511000000000&amp;text=Quero%20fazer%20um%20agendamento%20hoje!" target="_blank" rel="noopener noreferrer">R$ 145,00</a></span>
+          <span class="ajustes-preco"><a href="https://api.whatsapp.com/send?phone=5511000000000&text=Quero%20fazer%20um%20agendamento%20hoje!" target="_blank" rel="noopener noreferrer">R$ 145,00</a></span>
         </div>
       </div>
 
-      <div class="costura aos-init" data-aos="fade-up" data-aos-delay="250">
+      <div class="costura" data-aos="fade-up" data-aos-delay="250">
         <img src="imagem/sf2f.webp" alt="remendo de roupas">
         <div class="servicos-info">
           <strong>Remendar roupas</strong>
-          <span class="ajustes-preco"><a href="https://api.whatsapp.com/send?phone=5511000000000&amp;text=Quero%20fazer%20um%20agendamento%20hoje!" target="_blank" rel="noopener noreferrer">R$ 35,00</a></span>
+          <span class="ajustes-preco"><a href="https://api.whatsapp.com/send?phone=5511000000000&text=Quero%20fazer%20um%20agendamento%20hoje!" target="_blank" rel="noopener noreferrer">R$ 35,00</a></span>
         </div>
       </div>
 
-      <div class="costura aos-init" data-aos="fade-up" data-aos-delay="400">
+      <div class="costura" data-aos="fade-up" data-aos-delay="400">
         <img src="imagem/fs3f.webp" alt="Corte e barba">
         <div class="servicos-info">
           <strong>ajuste de ternos</strong>
-          <span class="ajustes-preco"><a href="https://api.whatsapp.com/send?phone=5511000000000&amp;text=Quero%20fazer%20um%20agendamento%20hoje!" target="_blank" rel="noopener noreferrer">R$ 105,00</a></span>
+          <span class="ajustes-preco" ><a href="https://api.whatsapp.com/send?phone=5511000000000&text=Quero%20fazer%20um%20agendamento%20hoje!" target="_blank" rel="noopener noreferrer">R$ 105,00</a></span>
         </div>
       </div>
 
@@ -110,7 +121,10 @@
     <h2>Onde estou?</h2>
   </div>
 
-  <iframe height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Mapa com a localiza&#231;&#227;o da loja de costura" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d914.4489231994506!2d-46.395690502136695!3d-23.539849637532022!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce64fded36391b%3A0x99894d06d1aaed22!2sTv.%20Ant%C3%B4nio%20Umbelino%20de%20Sousa%20-%20Lageado%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2008452-085!5e0!3m2!1spt-BR!2sbr!4v1795540063622!5m2!1spt-BR!2sbr" width="100%"></iframe>
+  <iframe
+    title="Mapa com a localização da loja de costura"
+ src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d914.4489231994506!2d-46.395690502136695!3d-23.539849637532022!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce64fded36391b%3A0x99894d06d1aaed22!2sTv.%20Ant%C3%B4nio%20Umbelino%20de%20Sousa%20-%20Lageado%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2008452-085!5e0!3m2!1spt-BR!2sbr!4v1795540063622!5m2!1spt-BR!2sbr"
+  width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 
   <!-- RODAPÉ -->
   <footer class="rodape">
@@ -124,150 +138,20 @@
       <img src="imagem/logom.webp" alt="Logo da costureira">
     </div>
 
-    <p>Copyright 2026 | Ateli&#234; da costureira - Todos os direitos reservados.</p>
+    <p>Copyright 2026 | Ateliê da costureira - Todos os direitos reservados.</p>
   </footer>
 
   <!-- BOTÃO FIXO DO WHATSAPP -->
-  <a data-aos-delay="400" href="https://api.whatsapp.com/send?phone=5511000000000&amp;text=Quero%20fazer%20um%20agendamento%20hoje!" class="botao-whatsapp aos-init" target="_blank" rel="noopener" data-aos="zoom-in-up">
+  <a
+    href="https://api.whatsapp.com/send?phone=5511000000000&text=Quero%20fazer%20um%20agendamento%20hoje!"
+    class="botao-whatsapp"
+    target="_blank" rel="noopener"
+    data-aos="zoom-in-up" data-aos-delay="400"
+  >
     <img src="imagem/whatsapp.webp" alt="Agendar pelo WhatsApp">
     <span class="dica-texto">Agende sua visita!</span>
   </a>
 
-  
-
-
-
-<iframe id="nl-badge-frame" title="Powered by Netlify" srcdoc="&lt;!doctype html&gt;&lt;html class=&quot;nl-narrow&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;color-scheme&quot; content=&quot;dark&quot;&gt;&lt;style&gt;
-    :root{--nl-vw:320px;--nl-vh:568px}
-    *{box-sizing:border-box}
-    html,body{margin:0;padding:0;background:transparent;overflow:hidden}
-    body{display:flex;align-items:flex-end;justify-content:flex-end;height:100vh;
-      padding:8px 18px 18px 8px;
-      font-family:-apple-system,BlinkMacSystemFont,&#39;Segoe UI&#39;,Roboto,Helvetica,Arial,sans-serif;font-size:14px;line-height:1.5;color:#f4f9f9;-webkit-font-smoothing:antialiased}
-    .nl-wrap{display:flex;flex-direction:column;align-items:flex-end;gap:10px;width:max-content;max-width:calc(var(--nl-vw,100vw) - 26px)}
-    button{font-family:inherit;cursor:pointer}
-    :focus-visible{outline:2px solid #32e6e2;outline-offset:2px;border-radius:6px}
-    .nl-icon-btn{position:relative;flex:none;width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;border-radius:8px;border:1px solid transparent;background:transparent;color:#d5e3e6;transition:background .15s ease,color .15s ease}
-    .nl-icon-btn:hover{background:rgba(255,255,255,0.08);color:#f4f9f9}
-    .nl-tap::after{content:&quot;&quot;;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
-      width:max(100%,44px);height:max(100%,44px)}
-    @keyframes nl-rise{from{opacity:0;transform:translateY(10px) scale(.97)}to{opacity:1;transform:none}}
-    @media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition:none!important}}
-  
-      .nl-card{position:relative;display:none;width:min(340px,calc(var(--nl-vw,100vw) - 26px));max-height:calc(var(--nl-vh,100vh) - 84px);overflow-y:auto;background:linear-gradient(180deg,#132832 0%,#0e1e25 100%);border:1px solid rgba(255,255,255,0.09);border-radius:18px;padding:18px;transform-origin:bottom right;animation:nl-rise .3s cubic-bezier(.34,1.4,.4,1) both}
-      .nl-card.open{display:block}
-      .nl-card-close{position:absolute;top:10px;right:10px}
-      .nl-card h2{margin:0;padding-right:30px;font-size:16px;font-weight:750;letter-spacing:-0.015em;line-height:1.35}
-      .nl-card h2 em{font-style:normal;background:linear-gradient(90deg,#32e6e2,#4d7cfe,#9a6bff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
-      .nl-card p{margin:8px 0 0;font-size:12.5px;color:#d5e3e6}
-      .nl-prompt{position:relative;margin-top:14px;background:#10222b;border:1px solid rgba(255,255,255,0.09);border-radius:14px;padding:10px 12px;transition:border-color .15s ease,box-shadow .15s ease}
-      .nl-prompt:focus-within{border-color:#05bdba;box-shadow:0 0 0 3px rgba(5,189,186,0.18)}
-      .nl-prompt textarea{display:block;width:100%;height:38px;resize:none;border:0;outline:none;background:transparent;color:#f4f9f9;font:inherit;font-size:13px;line-height:19px;padding:0 28px 0 0}
-      .nl-prompt textarea::placeholder{color:#a9bdc2}
-      .nl-send{position:absolute;right:9px;bottom:9px;width:24px;height:24px;flex:none;display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:50%;background:#05bdba;color:#02191b;transition:background .15s ease}
-      .nl-send:hover{background:#32e6e2}
-      @media (pointer: coarse){
-        .nl-prompt textarea{font-size:16px;line-height:21px;height:42px}
-      }
-      .nl-or{display:flex;align-items:center;gap:10px;margin:12px 0;font-size:10.5px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#a9bdc2}
-      .nl-or::before,.nl-or::after{content:&quot;&quot;;flex:1;height:1px;background:rgba(255,255,255,0.09)}
-      .nl-drop{display:flex;align-items:center;justify-content:space-between;gap:6px;text-decoration:none;background:#1b3a45;border:1px solid rgba(255,255,255,0.09);border-radius:10px;padding:10px 12px;font-size:13px;font-weight:600;color:#cfe0e3;transition:background .15s ease,color .15s ease,border-color .15s ease}
-      .nl-drop:hover{background:#224753;color:#f4f9f9;border-color:rgba(50,230,226,0.3)}
-      .nl-drop .nl-arrow{transition:transform .18s cubic-bezier(.34,1.4,.4,1)}
-      .nl-drop:hover .nl-arrow{transform:translateX(3px)}
-      .nl-badge{display:flex;align-items:center;gap:9px;white-space:nowrap;border:1px solid rgba(255,255,255,0.09);background:linear-gradient(180deg,#142b34,#0e1e25);color:#f4f9f9;border-radius:999px;padding:9px 14px 9px 11px;font-size:13px;font-weight:600;letter-spacing:0.01em;transition:border-color .2s ease}
-      .nl-badge:hover{border-color:rgba(50,230,226,0.26)}
-      .nl-hide{display:block;width:100%;margin-top:10px;border:0;background:transparent;color:#a9bdc2;font-size:11.5px;font-weight:600;padding:4px;border-radius:8px;transition:color .15s ease}
-      .nl-hide:hover{color:#d5e3e6;text-decoration:underline}
-      .nl-badge-label{color:#d5e3e6;font-weight:500}
-      .nl-badge-brand{font-weight:750}
-    &lt;/style&gt;&lt;/head&gt;&lt;body&gt;
-      &lt;div class=&quot;nl-wrap&quot;&gt;
-        &lt;section class=&quot;nl-card&quot; id=&quot;nl-card&quot; aria-label=&quot;Build your own site on Netlify&quot;&gt;
-          &lt;button type=&quot;button&quot; class=&quot;nl-icon-btn nl-tap nl-card-close&quot; id=&quot;nl-card-close&quot; aria-label=&quot;Close&quot;&gt;&lt;svg width=&quot;14&quot; height=&quot;14&quot; viewBox=&quot;0 0 16 16&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.9&quot; stroke-linecap=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M4.5 4.5 11.5 11.5M11.5 4.5 4.5 11.5&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;
-          &lt;h2&gt;&lt;em&gt;Build your own site with Netlify&lt;/em&gt;&lt;/h2&gt;
-          &lt;p&gt;Describe what you want, and an AI agent designs, builds and deploys it in minutes.&lt;/p&gt;
-          &lt;form class=&quot;nl-prompt&quot; action=&quot;https://app.netlify.com/start&quot; method=&quot;get&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
-            &lt;textarea name=&quot;prompt&quot; rows=&quot;2&quot; required maxlength=&quot;300&quot; autocomplete=&quot;off&quot;
-                      enterkeyhint=&quot;go&quot;
-                      placeholder=&quot;A shop for my handmade surfboards&amp;hellip;&quot;
-                      aria-label=&quot;Describe the site you want to build&quot;&gt;&lt;/textarea&gt;
-            &lt;button type=&quot;submit&quot; class=&quot;nl-send nl-tap&quot; aria-label=&quot;Build this site&quot;&gt;&lt;svg width=&quot;13&quot; height=&quot;13&quot; viewBox=&quot;0 0 16 16&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.8&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M8 12.75v-9.5M3.9 7.35 8 3.25l4.1 4.1&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;
-            &lt;input type=&quot;hidden&quot; name=&quot;utm_source&quot; value=&quot;netlify_badge&quot;&gt;
-            &lt;input type=&quot;hidden&quot; name=&quot;utm_campaign&quot; value=&quot;loops&quot;&gt;
-            &lt;input type=&quot;hidden&quot; name=&quot;utm_medium&quot; value=&quot;owned&quot;&gt;
-            &lt;input type=&quot;hidden&quot; name=&quot;utm_content&quot; value=&quot;prompt&quot;&gt;
-            &lt;input type=&quot;hidden&quot; name=&quot;utm_id&quot; value=&quot;d2b0d46c-4682-4dbf-a1d5-7be0bdfcd642&quot;&gt;
-            
-          &lt;/form&gt;
-          &lt;div class=&quot;nl-or&quot;&gt;&lt;span&gt;or&lt;/span&gt;&lt;/div&gt;
-          &lt;a class=&quot;nl-drop&quot; href=&quot;https://app.netlify.com/drop?utm_source=netlify_badge&amp;utm_campaign=loops&amp;utm_medium=owned&amp;utm_content=drop&amp;utm_id=d2b0d46c-4682-4dbf-a1d5-7be0bdfcd642&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
-            &lt;span&gt;Drop a site you already have&lt;/span&gt;&lt;span class=&quot;nl-arrow&quot; aria-hidden=&quot;true&quot;&gt;&amp;rarr;&lt;/span&gt;
-          &lt;/a&gt;
-          
-        &lt;/section&gt;
-        &lt;button type=&quot;button&quot; class=&quot;nl-badge&quot; id=&quot;nl-badge&quot; aria-expanded=&quot;false&quot; aria-controls=&quot;nl-card&quot;
-                aria-label=&quot;Powered by Netlify — build your own site&quot;&gt;
-          &lt;svg width=&quot;18&quot; height=&quot;18&quot; viewBox=&quot;-45.625 -47.625 456.25 456.25&quot; fill=&quot;none&quot; aria-hidden=&quot;true&quot;&gt;
-    &lt;path fill-rule=&quot;evenodd&quot; clip-rule=&quot;evenodd&quot; d=&quot;M122.608 207.222V298.975C122.608 301.415 123.574 303.775 125.317 305.518L177.467 357.668C181.06 361.261 186.932 361.261 190.525 357.668L232.675 315.519C236.268 311.926 236.268 306.053 232.675 302.434L133.119 202.878C129.231 198.99 122.608 201.726 122.608 207.222Z&quot; fill=&quot;white&quot;/&gt;
-    &lt;path fill-rule=&quot;evenodd&quot; clip-rule=&quot;evenodd&quot; d=&quot;M232.675 44.8449L190.525 2.69468C186.932 -0.898228 181.06 -0.898228 177.467 2.69468L125.317 54.846C123.574 56.5889 122.608 58.922 122.608 61.362V153.115C122.608 158.584 129.231 161.346 133.119 157.459L232.675 57.9031C236.268 54.3101 236.268 48.4385 232.675 44.8187V44.8449Z&quot; fill=&quot;white&quot;/&gt;
-    &lt;path fill-rule=&quot;evenodd&quot; clip-rule=&quot;evenodd&quot; d=&quot;M307.482 126.543L151.056 174.243C145.238 176.012 145.238 184.243 151.056 186.013L307.482 233.713C310.726 234.705 314.319 233.82 316.706 231.407L361.483 186.629C365.076 183.036 365.076 177.165 361.483 173.545L316.706 128.767C314.292 126.354 310.753 125.469 307.482 126.462V126.515V126.543Z&quot; fill=&quot;white&quot;/&gt;
-    &lt;path d=&quot;M48.6878 131.481L6.52195 173.647C2.91992 177.249 2.91992 183.089 6.52195 186.691L48.6883 228.857C52.2903 232.459 58.1302 232.459 61.7322 228.857L103.898 186.691C107.5 183.089 107.5 177.249 103.898 173.647L61.7317 131.481C58.1297 127.879 52.2899 127.879 48.6878 131.481Z&quot; fill=&quot;white&quot;/&gt;&lt;/svg&gt;
-          &lt;span&gt;&lt;span class=&quot;nl-badge-label&quot;&gt;Powered by&lt;/span&gt; &lt;span class=&quot;nl-badge-brand&quot;&gt;Netlify&lt;/span&gt;&lt;/span&gt;
-        &lt;/button&gt;
-      &lt;/div&gt;
-      &lt;script&gt;
-        
-    function nlSend(){
-      var wrap=document.querySelector(&#39;.nl-wrap&#39;),boxes=[];
-      for(var i=0;i&lt;wrap.children.length;i++){
-        var c=wrap.children[i];
-        if(!c.offsetWidth||!c.offsetHeight)continue;
-        boxes.push({x:c.offsetLeft-wrap.offsetLeft+8,
-                    y:c.offsetTop-wrap.offsetTop+8,
-                    w:c.offsetWidth,h:c.offsetHeight});
-      }
-      parent.postMessage({nlHud:&#39;resize&#39;,
-        width:wrap.offsetWidth+26,
-        height:wrap.offsetHeight+26,
-        boxes:boxes},&#39;*&#39;);
-    }
-    function nlSendSoon(){requestAnimationFrame(nlSend);}
-    window.addEventListener(&#39;load&#39;,nlSend);
-    window.addEventListener(&#39;message&#39;,function(e){
-      if(e.source!==parent||!e.data||e.data.nlHud!==&#39;viewport&#39;)return;
-      var s=document.documentElement.style;
-      s.setProperty(&#39;--nl-vw&#39;,e.data.w+&#39;px&#39;);
-      s.setProperty(&#39;--nl-vh&#39;,e.data.h+&#39;px&#39;);
-      document.documentElement.classList.toggle(&#39;nl-narrow&#39;,e.data.w&lt;600);
-      nlSendSoon();
-    });
-    var nlCoarse=window.matchMedia(&#39;(pointer: coarse)&#39;).matches;
-    function nlSubmit(form){
-      if(form.requestSubmit)return form.requestSubmit();
-      if(form.checkValidity&amp;&amp;!form.checkValidity())
-        return form.reportValidity&amp;&amp;form.reportValidity();
-      form.submit();
-    }
-  
-        var badge=document.getElementById(&#39;nl-badge&#39;),card=document.getElementById(&#39;nl-card&#39;),
-            box=card.querySelector(&#39;textarea&#39;);
-        function setOpen(open){
-          card.classList.toggle(&#39;open&#39;,open);
-          badge.setAttribute(&#39;aria-expanded&#39;,open?&#39;true&#39;:&#39;false&#39;);
-          nlSendSoon();
-          if(open&amp;&amp;!nlCoarse)box.focus();
-        }
-        box.addEventListener(&#39;keydown&#39;,function(e){
-          if(e.key===&#39;Enter&#39;&amp;&amp;!e.shiftKey){e.preventDefault();nlSubmit(box.form);}
-        });
-        badge.addEventListener(&#39;click&#39;,function(){setOpen(!card.classList.contains(&#39;open&#39;));});
-        document.getElementById(&#39;nl-card-close&#39;).addEventListener(&#39;click&#39;,function(){setOpen(false);badge.focus();});
-        document.addEventListener(&#39;keydown&#39;,function(e){
-          if(e.key===&#39;Escape&#39;&amp;&amp;card.classList.contains(&#39;open&#39;)){setOpen(false);badge.focus();}
-        });
-        card.addEventListener(&#39;click&#39;,function(e){
-          if(e.target.closest(&#39;#nl-hide&#39;))parent.postMessage({nlHud:&#39;state&#39;,value:&#39;hidden&#39;},&#39;*&#39;);
-        });
-      &lt;/script&gt;
-    &lt;/body&gt;&lt;/html&gt;" style="position: fixed; bottom: 0px; right: 0px; border: 0px; margin: 0px; padding: 0px; background: transparent; color-scheme: dark; z-index: 2147483645; width: 197px; height: 64px; clip-path: path(&quot;M 3 3 H 184 V 51 H 3 Z&quot;);" data-nl-ready="1"></iframe></body></html>
+  <script src="script.js"></script>
+</body>
+</html>
